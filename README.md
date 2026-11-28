@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0079-word-search](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0079-word-search) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2390-removing-stars-from-a-string](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2390-removing-stars-from-a-string) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -99,4 +100,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
