@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0343-integer-break) |
 | [0494-target-sum](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0516-longest-palindromic-subsequence) |
 | [0542-01-matrix](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0740-delete-and-earn) |
 ## Breadth-First Search
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0079-word-search](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0079-word-search) |
+| [0516-longest-palindromic-subsequence](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0516-longest-palindromic-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2390-removing-stars-from-a-string](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2390-removing-stars-from-a-string) |
 ## Depth-First Search
