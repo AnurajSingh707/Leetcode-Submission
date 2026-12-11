@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0516-longest-palindromic-subsequence) |
 | [0542-01-matrix](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0740-delete-and-earn) |
+| [0790-domino-and-tromino-tiling](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0790-domino-and-tromino-tiling) |
 ## Breadth-First Search
 |  |
 | ------- |
