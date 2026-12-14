@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0001-two-sum) |
 | [0079-word-search](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0079-word-search) |
 | [0377-combination-sum-iv](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0377-combination-sum-iv) |
 | [0494-target-sum](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0494-target-sum) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0001-two-sum) |
 | [0740-delete-and-earn](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0740-delete-and-earn) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sorting
