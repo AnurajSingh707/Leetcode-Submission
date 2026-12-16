@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0343-integer-break) |
 | [0633-sum-of-square-numbers](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0633-sum-of-square-numbers) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3024-type-of-triangle](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/3024-type-of-triangle) |
 ## Two Pointers
 |  |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0740-delete-and-earn) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3024-type-of-triangle](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/3024-type-of-triangle) |
 ## Hash Table
 |  |
