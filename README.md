@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0079-word-search) |
+| [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0733-flood-fill](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0733-flood-fill) |
 ## Matrix
 |  |
@@ -121,9 +122,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [2390-removing-stars-from-a-string](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/2390-removing-stars-from-a-string) |
+## Tree
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
