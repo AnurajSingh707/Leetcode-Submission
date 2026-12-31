@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0079-word-search) |
 | [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0733-flood-fill) |
 ## Matrix
 |  |
@@ -132,8 +133,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/AnurajSingh707/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
